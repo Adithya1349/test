@@ -1,0 +1,59 @@
+body{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+
+}
+.container{
+    width: 300px;
+    height: 500px;
+    border: 5px solid whitesmoke;
+    overlay: auto;
+    border-radius: 5px;
+    box-shadow: 20px;
+    gap: 10px;
+    text-align: center;
+    overflow: hidden;
+}
+.i1{
+    width: 300px;
+    overflow: hidden;
+}
+.container2{
+    width: 300px;
+    height: 500px;
+    border: 5px solid whitesmoke;
+    border-radius: 5px;
+    gap: 10px;
+    text-align: center;
+    overflow: hidden;
+}
+.i2{
+    width: 300px;
+    overflow: hidden;
+}
+.container3{
+    width: 300px;
+    height: 500px;
+    border: 5px solid whitesmoke;
+    border-radius: 5px;
+    gap: 10px;
+    text-align: center;
+    overflow: hidden;
+}
+.i3{
+    width: 300px;
+    overflow: hidden;
+}
+.b1{
+    background-color:black;
+    color:white;
+}
+.b2{
+    background-color:black;
+    color:white;
+}
+.b3{
+    background-color:black;
+    color:white;
+}
